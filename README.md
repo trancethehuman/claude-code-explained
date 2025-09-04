@@ -11,6 +11,7 @@
   - [Using Claude Code (beginner)](#using-claude-code-beginner)
   - [Automate things with Claude Code (intermediate)](#automate-things-with-claude-code-intermediate)
   - [Claude Code as part of your agentic product (advanced)](#claude-code-as-part-of-your-agentic-product-advanced)
+  - [Additional Resources](#additional-resources)
 
 ---
 
@@ -55,3 +56,9 @@ _[Content placeholder - Add automation examples, workflow configurations, and in
 For advanced users and product teams, Claude Code can be integrated into larger systems and workflows. This section covers API usage, custom integrations, and building agentic applications that leverage Claude Code's capabilities.
 
 _[Content placeholder - Add advanced integration examples, API documentation, and agentic product development guides]_
+
+## Additional Resources
+
+This section contains helpful links, documentation, community resources, and other materials to further your understanding and usage of Claude Code.
+
+_[Content placeholder - Add links to official documentation, tutorials, community forums, GitHub repositories, and other relevant resources]_
