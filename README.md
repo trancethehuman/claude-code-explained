@@ -44,6 +44,11 @@ Here's the fun part: as an SDK, Claude Code runs headlessly (i.e without an inte
 
 If you're using it locally on your machine, in the terminal, you're in "Interactive" mode.
 
+<figure>
+<img src="public/splash.png" alt="Claude Code interactive mode" width="360" />
+<figcaption><small><em>Interactive mode in Claude Code</em></small></figcaption>
+</figure>
+
 Like many developers who prefer single-minded focus over multi-tasking and retro-feel of the terminal, you may find more joy in vibe coding using Claude Code than IDE coding agents like Cursor, where you'll be reading code that is centered on screen and prompting in the side panel
 
 ### Plan mode
@@ -52,7 +57,7 @@ A common way to use Claude Code is to put it into plan mode (read-only, so it do
 
 ### Sub-agents
 
-Once you're familiar with basic Claude Code usage, you can look into creating sub-agents, which helps separate the context of the task at hand from the main agent loop for better performance overall! You can view sub-agents as employees of the main agent, with their own responsibilities (or personalities, as Anthropic coined), and are made to tackle very specific tasks (like QA, architectural planning, refactoring based on a new version of the docs, or anything you can think of) Sub-agents can start by either you prompting it to, or at the discretion of the main agent
+Once you're familiar with basic Claude Code usage, you can look into creating sub-agents, which helps separate the context of the task at hand from the main agent loop for better performance overall! You can view sub-agents as employees of the main agent, with their own responsibilities (or personalities, as Anthropic coined), and are made to tackle very specific tasks (like QA, architectural planning, refactoring based on a new version of the docs, or anything you can think of) Sub-agents can start by either you prompting it to, or at the discretion of the main agent.
 
 ## How to use Claude Code to learn vibe coding
 
