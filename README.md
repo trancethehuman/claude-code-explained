@@ -6,6 +6,9 @@
 </figure>
 </div>
 
+> [!NOTE]
+> We codified our learnings from [teaching 200+ AI builders on Maven](https://maven.com/agent-lab/agent-engineering-bootcamp) into this guide
+
 ## Table of Contents
 
 - [Claude Code, explained in plain English](#claude-code-explained-in-plain-english)
@@ -95,7 +98,7 @@ Another trick is to ask Claude for an architectural diagram. Just say, "draw me 
 Before telling Claude to build your feature, depending on the size of it, ask Claude to plan first! Press Shift + Tab to enter read-only plan-mode, then describe the feature in the chatbox. Once the plan is generated, make sure to read it carefully before approving. Depending on your level of experience, you might not know entirely all the steps that Claude Code is planning on doing, so you should ask it to clarify those items.
 
 <div align="left">
-<figure style="margin:0">
+<figure style="margin:0 0 32px 0">
 <img src="public/plan_mode_1.png" alt="Plan mode, which does not allow Claude Code to write to files" width="360" />
 <figcaption><small><em>To enter plan-mode, press Shift + Tab</em></small></figcaption>
 </figure>
