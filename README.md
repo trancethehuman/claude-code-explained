@@ -1,5 +1,7 @@
 # Claude Code, explained in plain English
 
+This guide is written by builders, for builders.
+
 <div align="left">
 <figure style="margin:0">
 <img src="public/claude_code_logo.jpg" alt="Claude Code Logo" width="600" />
@@ -8,8 +10,6 @@
 
 > [!NOTE]
 > We codified our learnings from [teaching 200+ AI builders on Maven](https://maven.com/agent-lab/agent-engineering-bootcamp) into this guide
-
-This guide is written by builders, for builders.
 
 ## Table of Contents
 
