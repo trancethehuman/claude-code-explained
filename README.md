@@ -2,7 +2,7 @@
 
 <div align="left">
 <figure style="margin:0">
-<img src="public/claude_code_logo.jpg" alt="Claude Code Logo" width="360" />
+<img src="public/claude_code_logo.jpg" alt="Claude Code Logo" width="600" />
 </figure>
 </div>
 
