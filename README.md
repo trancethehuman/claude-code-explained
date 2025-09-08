@@ -44,16 +44,25 @@ Here's the fun part: as an SDK, Claude Code runs headlessly (i.e without an inte
 
 If you're using it locally on your machine, in the terminal, you're in "Interactive" mode.
 
-<figure>
+<div align="left">
+<figure style="margin:0">
 <img src="public/splash.png" alt="Claude Code interactive mode" width="360" />
 <figcaption><small><em>Interactive mode in Claude Code</em></small></figcaption>
 </figure>
+</div>
 
 Like many developers who prefer single-minded focus over multi-tasking and retro-feel of the terminal, you may find more joy in vibe coding using Claude Code than IDE coding agents like Cursor, where you'll be reading code that is centered on screen and prompting in the side panel
 
 ### Plan mode
 
 A common way to use Claude Code is to put it into plan mode (read-only, so it doesn't write any code), review the plan, then tell it to write code.
+
+<div align="left">
+<figure style="margin:0">
+<img src="public/plan_mode.png" alt="Plan mode, which does not allow Claude Code to write to files" width="360" />
+<figcaption><small><em>Interactive mode in Claude Code</em></small></figcaption>
+</figure>
+</div>
 
 ### Sub-agents
 
