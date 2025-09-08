@@ -7,6 +7,8 @@
   - [What is Claude Code](#what-is-claude-code)
   - [How it works](#how-it-works)
   - [How people are using it](#how-people-are-using-it)
+    - [Plan mode](#plan-mode)
+    - [Sub-agents](#sub-agents)
   - [How to use Claude Code to learn vibe coding](#how-to-use-claude-code-to-learn-vibe-coding)
   - [Using Claude Code (beginner)](#using-claude-code-beginner)
   - [Automate things with Claude Code (intermediate)](#automate-things-with-claude-code-intermediate)
@@ -17,27 +19,42 @@
 
 ## What is Claude Code
 
-Claude Code is a powerful AI coding assistant that helps developers write, debug, and understand code more effectively. It combines advanced language understanding with practical coding knowledge to provide intelligent assistance across various programming languages and frameworks.
+Claude Code is a coding agent in the form of a command line interface program.
 
-_[Content placeholder - Add detailed explanation of what Claude Code is, its key features, and benefits]_
+There are two ways to use it:
+
+- As a tool (Interactive Mode)
+- As part of your software/product stack (Claude Code SDK)
+
+You can use it to write code, plan and architect softwares, and more. We'll get into use cases later in this guide.
 
 ## How it works
 
-Claude Code operates through a sophisticated understanding of programming languages, code patterns, and development workflows. It analyzes your code context, understands your intent, and provides relevant suggestions, explanations, and implementations.
+As a tool, Claude Code lets you run a coding agent powered by the latest LLMs from Anthropic. We can all agree that it is the best implementation of a coding agent using Anthropic models to date (compared to more mature products like Cursor, GitHub Copilot and Windsurf)
 
-_[Content placeholder - Add technical details about Claude Code's architecture, AI models, and processing capabilities]_
+The agent is given several built-in tools to read files and directories, search the web, and more. It relies heavily on planning before executing / writing code (using an appropriately named tool called "ToDo"). If you're not sure what an agent is, [read up on the popular ReAct pattern](https://arxiv.org/abs/2210.03629)!
+
+Everything underneath the agent is powered by LLMs (at the time of writing, `sonnet` and `opus` models)
+
+Here's the fun part: as an SDK, Claude Code runs headlessly (i.e without an interface) and can be deployed in any sandbox environment (GitHub Actions, E2B, EC2, Vercel Sandbox, Daytona, etc..) It can also run locally on your computer as an automation tool. Many startups are using it this way as part of their agentic products rather than buildig a custom LLM loop.
 
 ## How people are using it
 
-Developers around the world are leveraging Claude Code for various tasks including code generation, debugging, documentation, refactoring, and learning new technologies. From startups to enterprise teams, Claude Code is becoming an essential tool in modern development workflows.
+If you're using it locally on your machine, in the terminal, you're in "Interactive" mode.
 
-_[Content placeholder - Add real-world use cases, testimonials, and examples of how different types of developers are using Claude Code]_
+Like many developers who prefer single-minded focus over multi-tasking and retro-feel of the terminal, you may find more joy in vibe coding using Claude Code than IDE coding agents like Cursor, where you'll be reading code that is centered on screen and prompting in the side panel
+
+### Plan mode
+
+A common way to use Claude Code is to put it into plan mode (read-only, so it doesn't write any code), review the plan, then tell it to write code.
+
+### Sub-agents
+
+Once you're familiar with basic Claude Code usage, you can look into creating sub-agents, which helps separate the context of the task at hand from the main agent loop for better performance overall! You can view sub-agents as employees of the main agent, with their own responsibilities (or personalities, as Anthropic coined), and are made to tackle very specific tasks (like QA, architectural planning, refactoring based on a new version of the docs, or anything you can think of) Sub-agents can start by either you prompting it to, or at the discretion of the main agent
 
 ## How to use Claude Code to learn vibe coding
 
-Vibe coding is an intuitive approach to programming that emphasizes flow, creativity, and natural problem-solving. Claude Code can be an excellent companion for learning this style of coding by providing contextual explanations, suggesting alternative approaches, and helping you understand the "why" behind code patterns.
-
-_[Content placeholder - Add specific examples of how Claude Code helps with vibe coding, learning exercises, and practical tips for developing coding intuition]_
+Learning vibe-coding is different from learning how to code - you don't necessarily have to learn the syntax of what you're writing. Instead, you focus on what you want the end state to be. Anthropic had added Explanatory and Learning output styles recently, which helps folks who are new to vibe-coding understand what Claude Code is doing.
 
 ## Using Claude Code (beginner)
 
