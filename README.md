@@ -1,5 +1,11 @@
 # Claude Code, explained in plain English
 
+<div align="left">
+<figure style="margin:0">
+<img src="public/claude_code_logo.jpg" alt="Claude Code Logo" width="360" />
+</figure>
+</div>
+
 ## Table of Contents
 
 - [Claude Code, explained in plain English](#claude-code-explained-in-plain-english)
@@ -12,7 +18,7 @@
   - [How to use Claude Code to learn vibe coding](#how-to-use-claude-code-to-learn-vibe-coding)
   - [Using Claude Code (beginner)](#using-claude-code-beginner)
     - [Exploring a codebase](#exploring-a-codebase)
-    - [Writing code](#writing-code)
+    - [Building features](#building-features)
   - [Automate things with Claude Code (intermediate)](#automate-things-with-claude-code-intermediate)
   - [Claude Code as part of your agentic product (advanced)](#claude-code-as-part-of-your-agentic-product-advanced)
   - [Additional Resources](#additional-resources)
@@ -60,7 +66,7 @@ A common way to use Claude Code is to put it into plan mode (read-only, so it do
 <div align="left">
 <figure style="margin:0">
 <img src="public/plan_mode.png" alt="Plan mode, which does not allow Claude Code to write to files" width="360" />
-<figcaption><small><em>Interactive mode in Claude Code</em></small></figcaption>
+<figcaption><small><em>Plan mode in Claude Code</em></small></figcaption>
 </figure>
 </div>
 
@@ -84,22 +90,32 @@ If you're working in an existing codebase, start by asking Claude Code to give y
 
 Another trick is to ask Claude for an architectural diagram. Just say, "draw me a diagram of this project showing data flow". I like to add "data flow" just so I can read it left-to-right, or top-down instead of UML or services diagrams.
 
-### Writing code
+### Building features
+
+Before telling Claude to build your feature, depending on the size of it, ask Claude to plan first! Press Shift + Tab to enter read-only plan-mode, then describe the feature in the chatbox. Once the plan is generated, make sure to read it carefully before approving. Depending on your level of experience, you might not know entirely all the steps that Claude Code is planning on doing, so you should ask it to clarify those items.
+
+<div align="left">
+<figure style="margin:0">
+<img src="public/plan_mode_1.png" alt="Plan mode, which does not allow Claude Code to write to files" width="360" />
+<figcaption><small><em>To enter plan-mode, press Shift + Tab</em></small></figcaption>
+</figure>
+</div>
+
+<div align="left">
+<figure style="margin:0">
+<img src="public/plan_mode_2.png" alt="Plan mode, which does not allow Claude Code to write to files" width="360" />
+<figcaption><small><em>Now you can review the plan, decide whether to accept or ask more questions</em></small></figcaption>
+</figure>
+</div>
 
 ## Automate things with Claude Code (intermediate)
 
-Once you're comfortable with the basics, you can start automating repetitive coding tasks, generating boilerplate code, and creating custom workflows. This section explores intermediate techniques for maximizing productivity.
-
-_[Content placeholder - Add automation examples, workflow configurations, and intermediate techniques]_
+Coming Soon!
 
 ## Claude Code as part of your agentic product (advanced)
 
-For advanced users and product teams, Claude Code can be integrated into larger systems and workflows. This section covers API usage, custom integrations, and building agentic applications that leverage Claude Code's capabilities.
-
-_[Content placeholder - Add advanced integration examples, API documentation, and agentic product development guides]_
+Coming Soon!
 
 ## Additional Resources
 
-This section contains helpful links, documentation, community resources, and other materials to further your understanding and usage of Claude Code.
-
-_[Content placeholder - Add links to official documentation, tutorials, community forums, GitHub repositories, and other relevant resources]_
+Coming Soon!
