@@ -101,6 +101,8 @@ Before telling Claude to build your feature, depending on the size of it, ask Cl
 </figure>
 </div>
 
+</br>
+
 <div align="left">
 <figure style="margin:0">
 <img src="public/plan_mode_2.png" alt="Plan mode, which does not allow Claude Code to write to files" width="360" />
