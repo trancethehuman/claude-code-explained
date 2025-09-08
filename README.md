@@ -9,6 +9,8 @@
 > [!NOTE]
 > We codified our learnings from [teaching 200+ AI builders on Maven](https://maven.com/agent-lab/agent-engineering-bootcamp) into this guide
 
+This guide is written by builders, for builders.
+
 ## Table of Contents
 
 - [Claude Code, explained in plain English](#claude-code-explained-in-plain-english)
