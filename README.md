@@ -11,6 +11,8 @@
     - [Sub-agents](#sub-agents)
   - [How to use Claude Code to learn vibe coding](#how-to-use-claude-code-to-learn-vibe-coding)
   - [Using Claude Code (beginner)](#using-claude-code-beginner)
+    - [Exploring a codebase](#exploring-a-codebase)
+    - [Writing code](#writing-code)
   - [Automate things with Claude Code (intermediate)](#automate-things-with-claude-code-intermediate)
   - [Claude Code as part of your agentic product (advanced)](#claude-code-as-part-of-your-agentic-product-advanced)
   - [Additional Resources](#additional-resources)
@@ -54,13 +56,21 @@ Once you're familiar with basic Claude Code usage, you can look into creating su
 
 ## How to use Claude Code to learn vibe coding
 
-Learning vibe-coding is different from learning how to code - you don't necessarily have to learn the syntax of what you're writing. Instead, you focus on what you want the end state to be. Anthropic had added Explanatory and Learning output styles recently, which helps folks who are new to vibe-coding understand what Claude Code is doing.
+Learning vibe-coding is different from learning how to code - you don't necessarily have to learn the syntax of what you're writing. Instead, you focus on what you want the end state to be.
+
+Embracing vibe-coding means your main goal is to accomplish the task at hand without learning how to code. This requires a different mindset, which in turns make one special mode in Claude Code more valuable than the other.
+
+Anthropic had added Explanatory and Learning output styles recently, which helps folks who are new to vibe-coding understand what Claude Code is doing. Although there are two modes, I recommend you only use Explanatory mode when vibe-coding. Using Learning mode means Claude Code will require you to fill in the blanks for code it writes so that you can learn code, which is not the goal here. On the other hand, Explanatory mode lets Claude write code and explain that code in plain English while not slowing you down.
 
 ## Using Claude Code (beginner)
 
-Getting started with Claude Code is straightforward. This section covers the basics of setting up your environment, understanding the interface, and performing your first coding tasks with Claude Code assistance.
+### Exploring a codebase
 
-_[Content placeholder - Add step-by-step beginner tutorial, setup instructions, and basic usage examples]_
+If you're working in an existing codebase, start by asking Claude Code to give you a general understanding of it. Ask for specific things that you're interested in; I usually ask for a simple explanation of how user data flows through an application (e.g Claude would answer with something like "User inputs their credentials through a login page in Next.js, which connects to Clerk for authorization"). Keep asking Claude Code until you get a good sense of where the entrypoint to the codebase is, and how data flows end-to-end.
+
+Another trick is to ask Claude for an architectural diagram. Just say, "draw me a diagram of this project showing data flow". I like to add "data flow" just so I can read it left-to-right, or top-down instead of UML or services diagrams.
+
+### Writing code
 
 ## Automate things with Claude Code (intermediate)
 
